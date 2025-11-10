@@ -1,0 +1,68 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 90vw;
+    height: 80vh;
+}
+img/*:hover*/{
+    width:400px;
+    height: 300px;
+    animation-name:move;
+    animation-duration: 3s;
+    animation-delay: 1s;
+    animation-timing-function: ease;
+    animation-iteration-count: 1;
+    animation-direction:normal ;
+    animation-fill-mode:backwards;
+    
+}
+/*img:hover{
+    transform: scale(1.6);
+    background-color: aliceblue;
+}*/
+@keyframes move {
+   0%{
+    background-color: blue;
+    position: relative;
+    top: 0;
+    left: 0;
+    bottom: 100%;
+    right: 100%;
+   }
+   25%{
+    background-color: aqua;
+    position: relative;
+    top: 100%;
+    left: 100%;
+    bottom: 0;
+    right: 0;
+   }
+   50%{
+    background-color: blueviolet;
+    position: relative;
+    top: 100%;
+    left: 0;
+    right: 100%;
+    bottom: 0;
+   }
+   75%{
+    background-color: brown;
+    position: relative;
+    top: 100%;
+    left: 0;
+    right: 100%;
+    bottom: 0;
+   }
+   100%{
+    background-color: antiquewhite;
+    position: relative;
+    top: 0;
+    left: 100%;
+    right: 0;
+    bottom: 100%;
+   }
+
+}
